@@ -1,0 +1,54 @@
+<div class="page">
+  <div class="card">
+  
+
+    <div class="card__body">
+      <!-- Présentation -->
+      <section>
+        <h2>Présentation</h2>
+        <p>
+          {{ appName }} est une application qui aide à détecter certaines anomalies cardiaques
+          à partir de vos données cliniques et d’un électrocardiogramme (ECG).
+        </p>
+      </section>
+
+      <!-- Guide d’utilisation -->
+      <section>
+        <h2>Comment utiliser l’application ?</h2>
+        <ol>
+          <li *ngFor="let step of steps">{{ step }}</li>
+        </ol>
+      </section>
+
+      <!-- Diagnostics possibles -->
+      <section>
+        <h2>Diagnostics possibles</h2>
+        <div class="diagnostic-grid">
+          <div class="diagnostic-card" *ngFor="let d of diagnostics">
+            <span class="icon">{{ d.icon }}</span>
+            <h3>{{ d.name }} ({{ d.code }})</h3>
+            <p>{{ d.description }}</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Limites -->
+      <section>
+        <h2>Limites de l’application</h2>
+        <p>
+          Cet outil fournit une <strong>aide au diagnostic</strong> mais ne remplace en aucun cas un avis médical.
+          Les résultats doivent être interprétés par un professionnel de santé.
+        </p>
+      </section>
+
+      <!-- Mentions légales -->
+      <section>
+        <h2>Mentions légales</h2>
+        <p>
+          {{ appName }} est un projet académique. Il ne constitue pas un dispositif médical certifié.
+        </p>
+      </section>
+    </div>
+  </div>
+</div>
+

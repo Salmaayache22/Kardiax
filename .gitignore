@@ -1,0 +1,35 @@
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+
+# Fichiers de données volumineux
+**/models/*.pkl
+**/models/*.h5
+**/models/*.pth
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node.js (Angular)
+node_modules/
+dist/
+
+# Java (Spring Boot)
+target/
+build/
+*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

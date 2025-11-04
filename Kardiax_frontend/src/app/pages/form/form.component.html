@@ -1,0 +1,74 @@
+<div class="page">
+  <div class="card">
+    <div class="card__header">
+      <span class="badge">KARDIAX</span>
+      <h1>Test</h1>
+    </div>
+
+    <div class="card__body">
+      <form (ngSubmit)="onSubmit()" #form="ngForm" class="form-grid">
+  <div class="form-group">
+    <label>Age</label>
+    <input class="input" type="number" [(ngModel)]="age" name="age" required>
+  </div>
+
+  <div class="form-group">
+    <label>Sex</label>
+    <select class="select" [(ngModel)]="sex" name="sex" required>
+      <option value="1">Male</option>
+      <option value="0">Female</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Height (cm)</label>
+    <input class="input" type="number" [(ngModel)]="height" name="height" required>
+  </div>
+
+  <div class="form-group">
+    <label>Weight (kg)</label>
+    <input class="input" type="number" [(ngModel)]="weight" name="weight" required>
+  </div>
+
+  <div class="form-group">
+    <label>Infarction stade 1</label>
+    <input class="input" type="number" [(ngModel)]="infarction_stadium1" name="infarction_stadium1" required>
+  </div>
+
+  <div class="form-group">
+    <label>Infarction stade 2</label>
+    <input class="input" type="number" [(ngModel)]="infarction_stadium2" name="infarction_stadium2" required>
+  </div>
+
+  <div class="form-group">
+    <label>Pacemaker</label>
+    <select class="select" [(ngModel)]="pacemaker" name="pacemaker" required>
+      <option value="1">Oui</option>
+      <option value="0">Non</option>
+    </select>
+  </div>
+
+  <div class="form-group full">
+    <label>File .dat</label>
+    <input class="file" type="file" (change)="onFileDatSelected($event)" required>
+  </div>
+
+  <div class="form-group full">
+    <label>File .hea</label>
+    <input class="file" type="file" (change)="onFileHeaSelected($event)" required>
+  </div>
+
+  <div class="actions full">
+    <button class="btn btn--primary" type="submit">Predict</button>
+    <button class="btn btn--ghost" type="button" (click)="result=null">Delete Result</button>
+  </div>
+</form>
+<div *ngIf="result" class="result-box">
+  <h3>Résultat :</h3>
+  <pre>{{ result }}</pre>
+</div>
+
+    </div>
+  </div>
+</div>
+
